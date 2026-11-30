@@ -17,7 +17,7 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Clan Chief</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_DwemerSettlement</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>Clan Rourken</fixedName>
         <allowedCultures>

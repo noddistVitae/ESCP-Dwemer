@@ -11,7 +11,7 @@
         <pawnSingular>Dwemer</pawnSingular>
         <pawnsPlural>Dwemer</pawnsPlural>
         <leaderTitle>Tonal Architect</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_DwemerSettlementAlt</factionIconPath>
         <colorSpectrum>
             <li>(0.72, 0.5, 0.22)</li>
         </colorSpectrum>
